@@ -1,0 +1,49 @@
+name: Weekly Meta & Matchup Update
+
+on:
+  schedule:
+    # Runs every Monday at 06:00 UTC (11:30 AM IST)
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+    inputs:
+      regulation:
+        description: 'Active Regulation Label'
+        required: false
+        default: 'Regulation M-D'
+      format_hint:
+        description: 'Smogon Format ID Hint'
+        required: false
+        default: 'gen9championsvgc2026regmd'
+
+permissions:
+  contents: write
+
+jobs:
+  update-meta:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Fetch latest Smogon & Limitless Champions meta
+        run: |
+          python3 scripts/update_meta.py \
+            --regulation "${{ github.event.inputs.regulation || 'Regulation M-D' }}" \
+            --format-hint "${{ github.event.inputs.format_hint || 'gen9championsvgc2026regmd' }}"
+
+      - name: Commit updated meta.json (triggers Netlify/Pages redeploy)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/meta.json
+          if git diff --staged --quiet; then
+            echo "No meta changes detected this week."
+          else
+            git commit -m "chore(meta): weekly Champions meta update ($(date -u +'%Y-%m-%d'))"
+            git push
+          fi
