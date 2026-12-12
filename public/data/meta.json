@@ -1,0 +1,3434 @@
+{
+  "version": "2026.12.12",
+  "regulation": "Regulation M-D",
+  "regulationWindow": "Dec 2, 2026 \u2013 Mar 3, 2027",
+  "updatedAt": "2026-12-12T09:30:00Z",
+  "nextScheduledUpdate": "Every Monday 06:00 UTC via GitHub Actions",
+  "sources": [
+    {
+      "name": "Limitless Play Tournaments (Reg M-D)",
+      "sample": "13 tournaments \u00b7 696 teams",
+      "status": "synced"
+    },
+    {
+      "name": "Smogon Usage Stats (gen9championsvgc2026regmd)",
+      "sample": "Cutoffs: 0 / 1500 / 1630 / 1760",
+      "status": "synced"
+    }
+  ],
+  "pokedex": {
+    "Rillaboom": {
+      "types": [
+        "Grass"
+      ],
+      "base": {
+        "hp": 100,
+        "atk": 125,
+        "def": 90,
+        "spa": 60,
+        "spd": 70,
+        "spe": 85
+      },
+      "abilities": [
+        "Grassy Surge",
+        "Overgrow"
+      ],
+      "roles": [
+        "Fake Out",
+        "Terrain",
+        "Priority",
+        "Pivot"
+      ],
+      "usage": {
+        "limitless": 64.1,
+        "s1500": 54.8,
+        "s1630": 61.2,
+        "ingame": 58.5
+      },
+      "delta": 2.4,
+      "defaultSet": {
+        "ability": "Grassy Surge",
+        "item": "Assault Vest",
+        "nature": "Adamant",
+        "sp": {
+          "hp": 24,
+          "atk": 20,
+          "def": 6,
+          "spa": 0,
+          "spd": 12,
+          "spe": 4
+        },
+        "moves": [
+          "Fake Out",
+          "Grassy Glide",
+          "Wood Hammer",
+          "U-turn"
+        ]
+      },
+      "itemOdds": [
+        [
+          "Assault Vest",
+          62
+        ],
+        [
+          "Miracle Seed",
+          24
+        ],
+        [
+          "Choice Band",
+          9
+        ],
+        [
+          "Clear Amulet",
+          5
+        ]
+      ],
+      "topMoves": [
+        [
+          "Fake Out",
+          96
+        ],
+        [
+          "Grassy Glide",
+          94
+        ],
+        [
+          "Wood Hammer",
+          78
+        ],
+        [
+          "U-turn",
+          65
+        ],
+        [
+          "High Horsepower",
+          38
+        ],
+        [
+          "Protect",
+          22
+        ]
+      ],
+      "teammates": [
+        "Sneasler",
+        "Incineroar",
+        "Primarina",
+        "Mega Heatran",
+        "Mega Froslass"
+      ]
+    },
+    "Sneasler": {
+      "types": [
+        "Fighting",
+        "Poison"
+      ],
+      "base": {
+        "hp": 80,
+        "atk": 130,
+        "def": 60,
+        "spa": 40,
+        "spd": 80,
+        "spe": 120
+      },
+      "abilities": [
+        "Unburden",
+        "Poison Touch"
+      ],
+      "roles": [
+        "Fake Out",
+        "Sweeper",
+        "Speed Control"
+      ],
+      "usage": {
+        "limitless": 35.2,
+        "s1500": 39.4,
+        "s1630": 37.8,
+        "ingame": 41.0
+      },
+      "delta": 1.8,
+      "defaultSet": {
+        "ability": "Unburden",
+        "item": "Grassy Seed",
+        "nature": "Adamant",
+        "sp": {
+          "hp": 6,
+          "atk": 32,
+          "def": 0,
+          "spa": 0,
+          "spd": 0,
+          "spe": 28
+        },
+        "moves": [
+          "Dire Claw",
+          "Close Combat",
+          "Acrobatics",
+          "Protect"
+        ]
+      },
+      "itemOdds": [
+        [
+          "Grassy Seed",
+          68
+        ],
+        [
+          "Focus Sash",
+          24
+        ],
+        [
+          "White Herb",
+          5
+        ],
+        [
+          "Life Orb",
+          3
+        ]
+      ],
+      "topMoves": [
+        [
+          "Close Combat",
+          95
+        ],
+        [
+          "Dire Claw",
+          94
+        ],
+        [
+          "Protect",
+          88
+        ],
+        [
+          "Acrobatics",
+          64
+        ],
+        [
+          "Fake Out",
+          36
+        ],
+        [
+          "Coaching",
+          19
+        ]
+      ],
+      "teammates": [
+        "Rillaboom",
+        "Mega Heatran",
+        "Incineroar",
+        "Primarina",
+        "Gholdengo"
+      ]
+    },
+    "Incineroar": {
+      "types": [
+        "Fire",
+        "Dark"
+      ],
+      "base": {
+        "hp": 95,
+        "atk": 115,
+        "def": 90,
+        "spa": 80,
+        "spd": 90,
+        "spe": 60
+      },
+      "abilities": [
+        "Intimidate",
+        "Blaze"
+      ],
+      "roles": [
+        "Fake Out",
+        "Intimidate",
+        "Pivot"
+      ],
+      "usage": {
+        "limitless": 44.6,
+        "s1500": 51.2,
+        "s1630": 48.5,
+        "ingame": 53.0
+      },
+      "delta": -1.1,
+      "defaultSet": {
+        "ability": "Intimidate",
+        "item": "Safety Goggles",
+        "nature": "Careful",
+        "sp": {
+          "hp": 32,
+          "atk": 0,
+          "def": 16,
+          "spa": 0,
+          "spd": 14,
+          "spe": 4
+        },
+        "moves": [
+          "Fake Out",
+          "Flare Blitz",
+          "Knock Off",
+          "Parting Shot"
+        ]
+      },
+      "itemOdds": [
+        [
+          "Safety Goggles",
+          42
+        ],
+        [
+          "Sitrus Berry",
+          34
+        ],
+        [
+          "Assault Vest",
+          14
+        ],
+        [
+          "Rocky Helmet",
+          10
+        ]
+      ],
+      "topMoves": [
+        [
+          "Fake Out",
+          98
+        ],
+        [
+          "Parting Shot",
+          86
+        ],
+        [
+          "Flare Blitz",
+          82
+        ],
+        [
+          "Knock Off",
+          74
+        ],
+        [
+          "Will-O-Wisp",
+          28
+        ],
+        [
+          "Helping Hand",
+          18
+        ]
+      ],
+      "teammates": [
+        "Rillaboom",
+        "Primarina",
+        "Mega Salamence",
+        "Mega Latias",
+        "Garchomp"
+      ]
+    },
+    "Primarina": {
+      "types": [
+        "Water",
+        "Fairy"
+      ],
+      "base": {
+        "hp": 80,
+        "atk": 74,
+        "def": 74,
+        "spa": 126,
+        "spd": 116,
+        "spe": 60
+      },
+      "abilities": [
+        "Liquid Voice",
+        "Torrent"
+      ],
+      "roles": [
+        "Spread Attacker",
+        "Bulky Special"
+      ],
+      "usage": {
+        "limitless": 22.4,
+        "s1500": 26.8,
+        "s1630": 24.5,
+        "ingame": 27.1
+      },
+      "delta": 3.1,
+      "defaultSet": {
+        "ability": "Liquid Voice",
+        "item": "Throat Spray",
+        "nature": "Modest",
+        "sp": {
+          "hp": 22,
+          "atk": 0,
+          "def": 12,
+          "spa": 28,
+          "spd": 0,
+          "spe": 4
+        },
+        "moves": [
+          "Hyper Voice",
+          "Moonblast",
+          "Haze",
+          "Protect"
+        ]
+      },
+      "itemOdds": [
+        [
+          "Throat Spray",
+          55
+        ],
+        [
+          "Leftovers",
+          19
+        ],
+        [
+          "Life Orb",
+          14
+        ],
+        [
+          "Assault Vest",
+          12
+        ]
+      ],
+      "topMoves": [
+        [
+          "Hyper Voice",
+          96
+        ],
+        [
+          "Moonblast",
+          94
+        ],
+        [
+          "Protect",
+          84
+        ],
+        [
+          "Haze",
+          49
+        ],
+        [
+          "Icy Wind",
+          26
+        ],
+        [
+          "Perish Song",
+          12
+        ]
+      ],
+      "teammates": [
+        "Rillaboom",
+        "Incineroar",
+        "Sneasler",
+        "Mega Heatran",
+        "Kingambit"
+      ]
+    },
+    "Mega Froslass": {
+      "types": [
+        "Ice",
+        "Ghost"
+      ],
+      "base": {
+        "hp": 70,
+        "atk": 80,
+        "def": 70,
+        "spa": 140,
+        "spd": 100,
+        "spe": 120
+      },
+      "abilities": [
+        "Snow Warning",
+        "Cursed Body"
+      ],
+      "roles": [
+        "Mega",
+        "Weather",
+        "Spread Attacker",
+        "Speed Control"
+      ],
+      "isMega": true,
+      "usage": {
+        "limitless": 19.3,
+        "s1500": 18.0,
+        "s1630": 21.4,
+        "ingame": 20.2
+      },
+      "delta": 4.2,
+      "defaultSet": {
+        "ability": "Snow Warning",
+        "item": "Froslassite",
+        "nature": "Timid",
+        "sp": {
+          "hp": 2,
+          "atk": 0,
+          "def": 0,
+          "spa": 32,
+          "spd": 0,
+          "spe": 32
+        },
+        "moves": [
+          "Blizzard",
+          "Shadow Ball",
+          "Icy Wind",
+          "Protect"
+        ]
+      },
+      "itemOdds": [
+        [
+          "Froslassite",
+          100
+        ]
+      ],
+      "topMoves": [
+        [
+          "Blizzard",
+          96
+        ],
+        [
+          "Shadow Ball",
+          91
+        ],
+        [
+          "Protect",
+          89
+        ],
+        [
+          "Icy Wind",
+          58
+        ],
+        [
+          "Aurora Veil",
+          36
+        ],
+        [
+          "Destiny Bond",
+          14
+        ]
+      ],
+      "teammates": [
+        "Rillaboom",
+        "Incineroar",
+        "Sneasler",
+        "Garchomp",
+        "Kingambit"
+      ]
+    },
+    "Mega Floette": {
+      "types": [
+        "Fairy"
+      ],
+      "base": {
+        "hp": 74,
+        "atk": 85,
+        "def": 87,
+        "spa": 155,
+        "spd": 148,
+        "spe": 102
+      },
+      "abilities": [
+        "Fairy Aura"
+      ],
+      "roles": [
+        "Mega",
+        "Special Nuke",
+        "Spread Attacker"
+      ],
+      "isMega": true,
+      "usage": {
+        "limitless": 14.7,
+        "s1500": 15.6,
+        "s1630": 16.2,
+        "ingame": 14.9
+      },
+      "delta": 1.5,
+      "defaultSet": {
+        "ability": "Fairy Aura",
+        "item": "Floettite",
+        "nature": "Timid",
+        "sp": {
+          "hp": 10,
+          "atk": 0,
+          "def": 0,
+          "spa": 24,
+          "spd": 0,
+          "spe": 32
+        },
+        "moves": [
+          "Light of Ruin",
+          "Dazzling Gleam",
+          "Energy Ball",
+          "Protect"
+        ]
+      },
+      "itemOdds": [
+        [
+          "Floettite",
+          100
+        ]
+      ],
+      "topMoves": [
+        [
+          "Dazzling Gleam",
+          92
+        ],
+        [
+          "Light of Ruin",
+          84
+        ],
+        [
+          "Protect",
+          90
+        ],
+        [
+          "Moonblast",
+          45
+        ],
+        [
+          "Energy Ball",
+          38
+        ],
+        [
+          "Helping Hand",
+          22
+        ]
+      ],
+      "teammates": [
+        "Rillaboom",
+        "Incineroar",
+        "Garchomp",
+        "Kingambit",
+        "Whimsicott"
+      ]
+    },
+    "Mega Charizard Y": {
+      "types": [
+        "Fire",
+        "Flying"
+      ],
+      "base": {
+        "hp": 78,
+        "atk": 104,
+        "def": 78,
+        "spa": 159,
+        "spd": 115,
+        "spe": 100
+      },
+      "abilities": [
+        "Drought"
+      ],
+      "roles": [
+        "Mega",
+        "Weather",
+        "Spread Attacker"
+      ],
+      "isMega": true,
+      "usage": {
+        "limitless": 12.9,
+        "s1500": 17.5,
+        "s1630": 14.2,
+        "ingame": 19.4
+      },
+      "delta": -0.6,
+      "defaultSet": {
+        "ability": "Drought",
+        "item": "Charizardite Y",
+        "nature": "Timid",
+        "sp": {
+          "hp": 2,
+          "atk": 0,
+          "def": 0,
+          "spa": 32,
+          "spd": 0,
+          "spe": 32
+        },
+        "moves": [
+          "Heat Wave",
+          "Solar Beam",
+          "Overheat",
+          "Protect"
+        ]
+      },
+      "itemOdds": [
+        [
+          "Charizardite Y",
+          100
+        ]
+      ],
+      "topMoves": [
+        [
+          "Heat Wave",
+          97
+        ],
+        [
+          "Protect",
+          93
+        ],
+        [
+          "Solar Beam",
+          78
+        ],
+        [
+          "Overheat",
+          62
+        ],
+        [
+          "Air Slash",
+          28
+        ],
+        [
+          "Scorching Sands",
+          19
+        ]
+      ],
+      "teammates": [
+        "Venusaur",
+        "Rillaboom",
+        "Whimsicott",
+        "Garchomp",
+        "Farigiraf"
+      ]
+    },
+    "Garchomp": {
+      "types": [
+        "Dragon",
+        "Ground"
+      ],
+      "base": {
+        "hp": 108,
+        "atk": 130,
+        "def": 95,
+        "spa": 80,
+        "spd": 85,
+        "spe": 102
+      },
+      "abilities": [
+        "Rough Skin",
+        "Sand Veil"
+      ],
+      "roles": [
+        "Spread Attacker",
+        "Physical Sweeper"
+      ],
+      "usage": {
+        "limitless": 12.8,
+        "s1500": 19.2,
+        "s1630": 15.1,
+        "ingame": 21.5
+      },
+      "delta": 0.9,
+      "defaultSet": {
+        "ability": "Rough Skin",
+        "item": "Clear Amulet",
+        "nature": "Jolly",
+        "sp": {
+          "hp": 2,
+          "atk": 32,
+          "def": 0,
+          "spa": 0,
+          "spd": 0,
+          "spe": 32
+        },
+        "moves": [
+          "Earthquake",
+          "Dragon Claw",
+          "Stomping Tantrum",
+          "Protect"
+        ]
+      },
+      "itemOdds": [
+        [
+          "Clear Amulet",
+          48
+        ],
+        [
+          "Life Orb",
+          26
+        ],
+        [
+          "Choice Scarf",
+          18
+        ],
+        [
+          "Focus Sash",
+          8
+        ]
+      ],
+      "topMoves": [
+        [
+          "Earthquake",
+          91
+        ],
+        [
+          "Protect",
+          84
+        ],
+        [
+          "Dragon Claw",
+          76
+        ],
+        [
+          "Stomping Tantrum",
+          62
+        ],
+        [
+          "Rock Slide",
+          41
+        ],
+        [
+          "Swords Dance",
+          18
+        ]
+      ],
+      "teammates": [
+        "Mega Charizard Y",
+        "Mega Salamence",
+        "Corviknight",
+        "Whimsicott",
+        "Rillaboom"
+      ]
+    },
+    "Mega Salamence": {
+      "types": [
+        "Dragon",
+        "Flying"
+      ],
+      "base": {
+        "hp": 95,
+        "atk": 145,
+        "def": 130,
+        "spa": 120,
+        "spd": 90,
+        "spe": 120
+      },
+      "abilities": [
+        "Aerilate"
+      ],
+      "roles": [
+        "Mega",
+        "Spread Attacker",
+        "Speed Control"
+      ],
+      "isMega": true,
+      "usage": {
+        "limitless": 12.1,
+        "s1500": 14.3,
+        "s1630": 13.8,
+        "ingame": 16.0
+      },
+      "delta": 0.7,
+      "defaultSet": {
+        "ability": "Aerilate",
+        "item": "Salamencite",
+        "nature": "Timid",
+        "sp": {
+          "hp": 2,
+          "atk": 0,
+          "def": 0,
+          "spa": 32,
+          "spd": 0,
+          "spe": 32
+        },
+        "moves": [
+          "Hyper Voice",
+          "Draco Meteor",
+          "Tailwind",
+          "Protect"
+        ]
+      },
+      "itemOdds": [
+        [
+          "Salamencite",
+          100
+        ]
+      ],
+      "topMoves": [
+        [
+          "Hyper Voice",
+          86
+        ],
+        [
+          "Protect",
+          92
+        ],
+        [
+          "Draco Meteor",
+          68
+        ],
+        [
+          "Double-Edge",
+          48
+        ],
+        [
+          "Tailwind",
+          46
+        ],
+        [
+          "Flamethrower",
+          25
+        ]
+      ],
+      "teammates": [
+        "Incineroar",
+        "Kingambit",
+        "Rillaboom",
+        "Gholdengo",
+        "Primarina"
+      ]
+    },
+    "Gholdengo": {
+      "types": [
+        "Steel",
+        "Ghost"
+      ],
+      "base": {
+        "hp": 87,
+        "atk": 60,
+        "def": 95,
+        "spa": 133,
+        "spd": 91,
+        "spe": 84
+      },
+      "abilities": [
+        "Good as Gold"
+      ],
+      "roles": [
+        "Spread Attacker",
+        "Setup",
+        "Status Immune"
+      ],
+      "usage": {
+        "limitless": 11.2,
+        "s1500": 16.4,
+        "s1630": 14.0,
+        "ingame": 17.8
+      },
+      "delta": -0.4,
+      "defaultSet": {
+        "ability": "Good as Gold",
+        "item": "Choice Specs",
+        "nature": "Modest",
+        "sp": {
+          "hp": 18,
+          "atk": 0,
+          "def": 0,
+          "spa": 32,
+          "spd": 0,
+          "spe": 16
+        },
+        "moves": [
+          "Make It Rain",
+          "Shadow Ball",
+          "Power Gem",
+          "Trick"
+        ]
+      },
+      "itemOdds": [
+        [
+          "Choice Specs",
+          44
+        ],
+        [
+          "Metal Coat",
+          24
+        ],
+        [
+          "Leftovers",
+          18
+        ],
+        [
+          "Choice Scarf",
+          14
+        ]
+      ],
+      "topMoves": [
+        [
+          "Make It Rain",
+          99
+        ],
+        [
+          "Shadow Ball",
+          96
+        ],
+        [
+          "Protect",
+          58
+        ],
+        [
+          "Nasty Plot",
+          41
+        ],
+        [
+          "Trick",
+          24
+        ],
+        [
+          "Power Gem",
+          21
+        ]
+      ],
+      "teammates": [
+        "Whimsicott",
+        "Rillaboom",
+        "Sneasler",
+        "Incineroar",
+        "Mega Salamence"
+      ]
+    },
+    "Mega Staraptor": {
+      "types": [
+        "Fighting",
+        "Flying"
+      ],
+      "base": {
+        "hp": 85,
+        "atk": 140,
+        "def": 100,
+        "spa": 60,
+        "spd": 90,
+        "spe": 110
+      },
+      "abilities": [
+        "Contrary"
+      ],
+      "roles": [
+        "Mega",
+        "Intimidate",
+        "Physical Sweeper"
+      ],
+      "isMega": true,
+      "usage": {
+        "limitless": 10.5,
+        "s1500": 11.2,
+        "s1630": 11.9,
+        "ingame": 12.6
+      },
+      "delta": 2.9,
+      "defaultSet": {
+        "ability": "Contrary",
+        "item": "Staraptorite",
+        "nature": "Jolly",
+        "sp": {
+          "hp": 2,
+          "atk": 32,
+          "def": 0,
+          "spa": 0,
+          "spd": 0,
+          "spe": 32
+        },
+        "moves": [
+          "Brave Bird",
+          "Close Combat",
+          "Tailwind",
+          "Protect"
+        ]
+      },
+      "itemOdds": [
+        [
+          "Staraptorite",
+          100
+        ]
+      ],
+      "topMoves": [
+        [
+          "Brave Bird",
+          95
+        ],
+        [
+          "Close Combat",
+          94
+        ],
+        [
+          "Protect",
+          88
+        ],
+        [
+          "Tailwind",
+          54
+        ],
+        [
+          "Quick Attack",
+          29
+        ],
+        [
+          "U-turn",
+          24
+        ]
+      ],
+      "teammates": [
+        "Whimsicott",
+        "Sylveon",
+        "Rampardos",
+        "Rillaboom",
+        "Garchomp"
+      ]
+    },
+    "Mega Heatran": {
+      "types": [
+        "Fire",
+        "Steel"
+      ],
+      "base": {
+        "hp": 91,
+        "atk": 120,
+        "def": 106,
+        "spa": 175,
+        "spd": 141,
+        "spe": 67
+      },
+      "abilities": [
+        "Water Compaction"
+      ],
+      "roles": [
+        "Mega",
+        "Spread Attacker",
+        "Trick Room Check"
+      ],
+      "isMega": true,
+      "usage": {
+        "limitless": 10.2,
+        "s1500": 13.8,
+        "s1630": 15.6,
+        "ingame": 14.5
+      },
+      "delta": 5.3,
+      "defaultSet": {
+        "ability": "Water Compaction",
+        "item": "Heatranite",
+        "nature": "Modest",
+        "sp": {
+          "hp": 32,
+          "atk": 0,
+          "def": 2,
+          "spa": 32,
+          "spd": 0,
+          "spe": 0
+        },
+        "moves": [
+          "Heat Wave",
+          "Earth Power",
+          "Flash Cannon",
+          "Protect"
+        ]
+      },
+      "itemOdds": [
+        [
+          "Heatranite",
+          100
+        ]
+      ],
+      "topMoves": [
+        [
+          "Heat Wave",
+          95
+        ],
+        [
+          "Earth Power",
+          92
+        ],
+        [
+          "Protect",
+          94
+        ],
+        [
+          "Flash Cannon",
+          76
+        ],
+        [
+          "Magma Storm",
+          24
+        ],
+        [
+          "Substitute",
+          16
+        ]
+      ],
+      "teammates": [
+        "Rillaboom",
+        "Sneasler",
+        "Primarina",
+        "Farigiraf",
+        "Whimsicott"
+      ]
+    },
+    "Kingambit": {
+      "types": [
+        "Dark",
+        "Steel"
+      ],
+      "base": {
+        "hp": 100,
+        "atk": 135,
+        "def": 120,
+        "spa": 60,
+        "spd": 85,
+        "spe": 50
+      },
+      "abilities": [
+        "Defiant"
+      ],
+      "roles": [
+        "Priority",
+        "Intimidate Punish",
+        "Trick Room Sweeper"
+      ],
+      "usage": {
+        "limitless": 15.8,
+        "s1500": 18.9,
+        "s1630": 17.2,
+        "ingame": 20.1
+      },
+      "delta": 1.1,
+      "defaultSet": {
+        "ability": "Defiant",
+        "item": "Black Glasses",
+        "nature": "Adamant",
+        "sp": {
+          "hp": 32,
+          "atk": 32,
+          "def": 0,
+          "spa": 0,
+          "spd": 2,
+          "spe": 0
+        },
+        "moves": [
+          "Kowtow Cleave",
+          "Sucker Punch",
+          "Iron Head",
+          "Protect"
+        ]
+      },
+      "itemOdds": [
+        [
+          "Black Glasses",
+          46
+        ],
+        [
+          "Assault Vest",
+          38
+        ],
+        [
+          "Safety Goggles",
+          10
+        ],
+        [
+          "Clear Amulet",
+          6
+        ]
+      ],
+      "topMoves": [
+        [
+          "Sucker Punch",
+          98
+        ],
+        [
+          "Kowtow Cleave",
+          92
+        ],
+        [
+          "Iron Head",
+          88
+        ],
+        [
+          "Protect",
+          62
+        ],
+        [
+          "Swords Dance",
+          34
+        ],
+        [
+          "Low Kick",
+          20
+        ]
+      ],
+      "teammates": [
+        "Mega Salamence",
+        "Mega Froslass",
+        "Rillaboom",
+        "Primarina",
+        "Farigiraf"
+      ]
+    },
+    "Farigiraf": {
+      "types": [
+        "Normal",
+        "Psychic"
+      ],
+      "base": {
+        "hp": 120,
+        "atk": 90,
+        "def": 70,
+        "spa": 110,
+        "spd": 70,
+        "spe": 60
+      },
+      "abilities": [
+        "Armor Tail"
+      ],
+      "roles": [
+        "Trick Room",
+        "Anti-Priority",
+        "Support"
+      ],
+      "usage": {
+        "limitless": 13.4,
+        "s1500": 15.0,
+        "s1630": 14.8,
+        "ingame": 16.2
+      },
+      "delta": 0.5,
+      "defaultSet": {
+        "ability": "Armor Tail",
+        "item": "Throat Spray",
+        "nature": "Quiet",
+        "sp": {
+          "hp": 32,
+          "atk": 0,
+          "def": 14,
+          "spa": 16,
+          "spd": 4,
+          "spe": 0
+        },
+        "moves": [
+          "Trick Room",
+          "Hyper Voice",
+          "Psychic",
+          "Helping Hand"
+        ]
+      },
+      "itemOdds": [
+        [
+          "Throat Spray",
+          44
+        ],
+        [
+          "Safety Goggles",
+          28
+        ],
+        [
+          "Sitrus Berry",
+          18
+        ],
+        [
+          "Mental Herb",
+          10
+        ]
+      ],
+      "topMoves": [
+        [
+          "Trick Room",
+          94
+        ],
+        [
+          "Hyper Voice",
+          86
+        ],
+        [
+          "Psychic",
+          78
+        ],
+        [
+          "Helping Hand",
+          62
+        ],
+        [
+          "Protect",
+          46
+        ],
+        [
+          "Imprison",
+          22
+        ]
+      ],
+      "teammates": [
+        "Mega Heatran",
+        "Mega Charizard Y",
+        "Kingambit",
+        "Rampardos",
+        "Sylveon"
+      ]
+    },
+    "Whimsicott": {
+      "types": [
+        "Grass",
+        "Fairy"
+      ],
+      "base": {
+        "hp": 60,
+        "atk": 67,
+        "def": 85,
+        "spa": 77,
+        "spd": 75,
+        "spe": 116
+      },
+      "abilities": [
+        "Prankster"
+      ],
+      "roles": [
+        "Tailwind",
+        "Speed Control",
+        "Disruption"
+      ],
+      "usage": {
+        "limitless": 16.5,
+        "s1500": 22.8,
+        "s1630": 18.4,
+        "ingame": 24.0
+      },
+      "delta": -0.8,
+      "defaultSet": {
+        "ability": "Prankster",
+        "item": "Focus Sash",
+        "nature": "Timid",
+        "sp": {
+          "hp": 2,
+          "atk": 0,
+          "def": 0,
+          "spa": 32,
+          "spd": 0,
+          "spe": 32
+        },
+        "moves": [
+          "Tailwind",
+          "Moonblast",
+          "Encore",
+          "Sunny Day"
+        ]
+      },
+      "itemOdds": [
+        [
+          "Focus Sash",
+          62
+        ],
+        [
+          "Covert Cloak",
+          34
+        ],
+        [
+          "Mental Herb",
+          4
+        ]
+      ],
+      "topMoves": [
+        [
+          "Tailwind",
+          99
+        ],
+        [
+          "Moonblast",
+          92
+        ],
+        [
+          "Encore",
+          76
+        ],
+        [
+          "Protect",
+          54
+        ],
+        [
+          "Sunny Day",
+          38
+        ],
+        [
+          "Helping Hand",
+          28
+        ]
+      ],
+      "teammates": [
+        "Mega Charizard Y",
+        "Gholdengo",
+        "Mega Staraptor",
+        "Sylveon",
+        "Rampardos"
+      ]
+    },
+    "Archaludon": {
+      "types": [
+        "Steel",
+        "Dragon"
+      ],
+      "base": {
+        "hp": 90,
+        "atk": 105,
+        "def": 130,
+        "spa": 125,
+        "spd": 65,
+        "spe": 85
+      },
+      "abilities": [
+        "Stamina",
+        "Stalwart"
+      ],
+      "roles": [
+        "Rain Sweeper",
+        "Bulky Special"
+      ],
+      "usage": {
+        "limitless": 7.2,
+        "s1500": 11.4,
+        "s1630": 9.8,
+        "ingame": 12.1
+      },
+      "delta": -1.3,
+      "defaultSet": {
+        "ability": "Stamina",
+        "item": "Assault Vest",
+        "nature": "Modest",
+        "sp": {
+          "hp": 28,
+          "atk": 0,
+          "def": 4,
+          "spa": 20,
+          "spd": 14,
+          "spe": 0
+        },
+        "moves": [
+          "Electro Shot",
+          "Draco Meteor",
+          "Flash Cannon",
+          "Body Press"
+        ]
+      },
+      "itemOdds": [
+        [
+          "Assault Vest",
+          76
+        ],
+        [
+          "Power Herb",
+          18
+        ],
+        [
+          "Leftovers",
+          6
+        ]
+      ],
+      "topMoves": [
+        [
+          "Electro Shot",
+          97
+        ],
+        [
+          "Body Press",
+          91
+        ],
+        [
+          "Flash Cannon",
+          88
+        ],
+        [
+          "Draco Meteor",
+          74
+        ],
+        [
+          "Snarl",
+          26
+        ],
+        [
+          "Protect",
+          18
+        ]
+      ],
+      "teammates": [
+        "Pelipper",
+        "Politoed",
+        "Rillaboom",
+        "Basculegion",
+        "Incineroar"
+      ]
+    },
+    "Pelipper": {
+      "types": [
+        "Water",
+        "Flying"
+      ],
+      "base": {
+        "hp": 60,
+        "atk": 50,
+        "def": 100,
+        "spa": 95,
+        "spd": 70,
+        "spe": 65
+      },
+      "abilities": [
+        "Drizzle"
+      ],
+      "roles": [
+        "Weather",
+        "Tailwind",
+        "Wide Guard"
+      ],
+      "usage": {
+        "limitless": 6.3,
+        "s1500": 10.2,
+        "s1630": 8.4,
+        "ingame": 10.9
+      },
+      "delta": -0.9,
+      "defaultSet": {
+        "ability": "Drizzle",
+        "item": "Focus Sash",
+        "nature": "Modest",
+        "sp": {
+          "hp": 2,
+          "atk": 0,
+          "def": 0,
+          "spa": 32,
+          "spd": 0,
+          "spe": 32
+        },
+        "moves": [
+          "Weather Ball",
+          "Hurricane",
+          "Wide Guard",
+          "Tailwind"
+        ]
+      },
+      "itemOdds": [
+        [
+          "Focus Sash",
+          68
+        ],
+        [
+          "Damp Rock",
+          16
+        ],
+        [
+          "Covert Cloak",
+          16
+        ]
+      ],
+      "topMoves": [
+        [
+          "Hurricane",
+          96
+        ],
+        [
+          "Weather Ball",
+          94
+        ],
+        [
+          "Wide Guard",
+          82
+        ],
+        [
+          "Tailwind",
+          79
+        ],
+        [
+          "Protect",
+          45
+        ]
+      ],
+      "teammates": [
+        "Archaludon",
+        "Basculegion",
+        "Rillaboom",
+        "Sneasler",
+        "Mega Swampert"
+      ]
+    },
+    "Dondozo": {
+      "types": [
+        "Water"
+      ],
+      "base": {
+        "hp": 150,
+        "atk": 100,
+        "def": 115,
+        "spa": 65,
+        "spd": 65,
+        "spe": 35
+      },
+      "abilities": [
+        "Unaware",
+        "Oblivious"
+      ],
+      "roles": [
+        "Commander Sweeper",
+        "Bulky Wall"
+      ],
+      "usage": {
+        "limitless": 5.6,
+        "s1500": 8.4,
+        "s1630": 7.1,
+        "ingame": 9.8
+      },
+      "delta": 1.4,
+      "defaultSet": {
+        "ability": "Unaware",
+        "item": "Leftovers",
+        "nature": "Adamant",
+        "sp": {
+          "hp": 16,
+          "atk": 24,
+          "def": 4,
+          "spa": 0,
+          "spd": 16,
+          "spe": 6
+        },
+        "moves": [
+          "Wave Crash",
+          "Order Up",
+          "Earthquake",
+          "Protect"
+        ]
+      },
+      "itemOdds": [
+        [
+          "Leftovers",
+          72
+        ],
+        [
+          "Sitrus Berry",
+          16
+        ],
+        [
+          "Heavy-Duty Boots",
+          6
+        ],
+        [
+          "Lum Berry",
+          6
+        ]
+      ],
+      "topMoves": [
+        [
+          "Wave Crash",
+          96
+        ],
+        [
+          "Order Up",
+          95
+        ],
+        [
+          "Protect",
+          94
+        ],
+        [
+          "Earthquake",
+          78
+        ],
+        [
+          "Substitute",
+          22
+        ],
+        [
+          "Heavy Slam",
+          12
+        ]
+      ],
+      "teammates": [
+        "Tatsugiri",
+        "Mega Tatsugiri",
+        "Glimmora",
+        "Mega Glimmora",
+        "Dragonite"
+      ]
+    },
+    "Tatsugiri": {
+      "types": [
+        "Dragon",
+        "Water"
+      ],
+      "base": {
+        "hp": 68,
+        "atk": 50,
+        "def": 60,
+        "spa": 120,
+        "spd": 95,
+        "spe": 82
+      },
+      "abilities": [
+        "Commander"
+      ],
+      "roles": [
+        "Commander",
+        "Fast Special"
+      ],
+      "usage": {
+        "limitless": 5.6,
+        "s1500": 8.2,
+        "s1630": 7.0,
+        "ingame": 9.5
+      },
+      "delta": 1.3,
+      "defaultSet": {
+        "ability": "Commander",
+        "item": "Choice Scarf",
+        "nature": "Timid",
+        "sp": {
+          "hp": 2,
+          "atk": 0,
+          "def": 0,
+          "spa": 32,
+          "spd": 0,
+          "spe": 32
+        },
+        "moves": [
+          "Muddy Water",
+          "Draco Meteor",
+          "Icy Wind",
+          "Helping Hand"
+        ]
+      },
+      "itemOdds": [
+        [
+          "Choice Scarf",
+          62
+        ],
+        [
+          "Focus Sash",
+          28
+        ],
+        [
+          "Tatsugirite",
+          10
+        ]
+      ],
+      "topMoves": [
+        [
+          "Draco Meteor",
+          96
+        ],
+        [
+          "Muddy Water",
+          92
+        ],
+        [
+          "Icy Wind",
+          74
+        ],
+        [
+          "Protect",
+          36
+        ],
+        [
+          "Helping Hand",
+          34
+        ]
+      ],
+      "teammates": [
+        "Dondozo",
+        "Mega Glimmora",
+        "Dragonite",
+        "Gholdengo",
+        "Rillaboom"
+      ]
+    },
+    "Mega Garchomp Z": {
+      "types": [
+        "Dragon"
+      ],
+      "base": {
+        "hp": 108,
+        "atk": 130,
+        "def": 85,
+        "spa": 141,
+        "spd": 85,
+        "spe": 151
+      },
+      "abilities": [
+        "Levitate"
+      ],
+      "roles": [
+        "Mega",
+        "Hyper Offense",
+        "Speed Demon"
+      ],
+      "isMega": true,
+      "usage": {
+        "limitless": 5.6,
+        "s1500": 7.8,
+        "s1630": 6.9,
+        "ingame": 8.4
+      },
+      "delta": 2.1,
+      "defaultSet": {
+        "ability": "Levitate",
+        "item": "Garchompite Z",
+        "nature": "Timid",
+        "sp": {
+          "hp": 2,
+          "atk": 0,
+          "def": 0,
+          "spa": 32,
+          "spd": 0,
+          "spe": 32
+        },
+        "moves": [
+          "Draco Meteor",
+          "Earth Power",
+          "Flamethrower",
+          "Protect"
+        ]
+      },
+      "itemOdds": [
+        [
+          "Garchompite Z",
+          100
+        ]
+      ],
+      "topMoves": [
+        [
+          "Draco Meteor",
+          94
+        ],
+        [
+          "Earth Power",
+          88
+        ],
+        [
+          "Protect",
+          91
+        ],
+        [
+          "Flamethrower",
+          62
+        ],
+        [
+          "Dragon Pulse",
+          44
+        ],
+        [
+          "Breaking Swipe",
+          21
+        ]
+      ],
+      "teammates": [
+        "Rillaboom",
+        "Incineroar",
+        "Gholdengo",
+        "Whimsicott",
+        "Primarina"
+      ]
+    },
+    "Mega Gengar": {
+      "types": [
+        "Ghost",
+        "Poison"
+      ],
+      "base": {
+        "hp": 60,
+        "atk": 65,
+        "def": 80,
+        "spa": 170,
+        "spd": 95,
+        "spe": 130
+      },
+      "abilities": [
+        "Shadow Tag"
+      ],
+      "roles": [
+        "Mega",
+        "Trapper",
+        "Perish Trap"
+      ],
+      "isMega": true,
+      "usage": {
+        "limitless": 5.5,
+        "s1500": 6.9,
+        "s1630": 7.5,
+        "ingame": 6.4
+      },
+      "delta": 0.6,
+      "defaultSet": {
+        "ability": "Shadow Tag",
+        "item": "Gengarite",
+        "nature": "Timid",
+        "sp": {
+          "hp": 24,
+          "atk": 0,
+          "def": 0,
+          "spa": 10,
+          "spd": 0,
+          "spe": 32
+        },
+        "moves": [
+          "Shadow Ball",
+          "Sludge Bomb",
+          "Perish Song",
+          "Protect"
+        ]
+      },
+      "itemOdds": [
+        [
+          "Gengarite",
+          100
+        ]
+      ],
+      "topMoves": [
+        [
+          "Protect",
+          97
+        ],
+        [
+          "Shadow Ball",
+          88
+        ],
+        [
+          "Sludge Bomb",
+          76
+        ],
+        [
+          "Perish Song",
+          58
+        ],
+        [
+          "Icy Wind",
+          41
+        ],
+        [
+          "Disable",
+          29
+        ]
+      ],
+      "teammates": [
+        "Incineroar",
+        "Politoed",
+        "Primarina",
+        "Rillaboom",
+        "Gothitelle"
+      ]
+    },
+    "Mega Tyranitar": {
+      "types": [
+        "Rock",
+        "Dark"
+      ],
+      "base": {
+        "hp": 100,
+        "atk": 164,
+        "def": 150,
+        "spa": 95,
+        "spd": 120,
+        "spe": 71
+      },
+      "abilities": [
+        "Sand Stream"
+      ],
+      "roles": [
+        "Mega",
+        "Weather",
+        "Spread Attacker"
+      ],
+      "isMega": true,
+      "usage": {
+        "limitless": 4.9,
+        "s1500": 6.2,
+        "s1630": 5.5,
+        "ingame": 7.3
+      },
+      "delta": 0.4,
+      "defaultSet": {
+        "ability": "Sand Stream",
+        "item": "Tyranitarite",
+        "nature": "Adamant",
+        "sp": {
+          "hp": 20,
+          "atk": 32,
+          "def": 0,
+          "spa": 0,
+          "spd": 0,
+          "spe": 14
+        },
+        "moves": [
+          "Rock Slide",
+          "Knock Off",
+          "Low Kick",
+          "Protect"
+        ]
+      },
+      "itemOdds": [
+        [
+          "Tyranitarite",
+          100
+        ]
+      ],
+      "topMoves": [
+        [
+          "Rock Slide",
+          96
+        ],
+        [
+          "Protect",
+          92
+        ],
+        [
+          "Knock Off",
+          78
+        ],
+        [
+          "Dragon Dance",
+          44
+        ],
+        [
+          "Low Kick",
+          42
+        ],
+        [
+          "Tera Blast",
+          10
+        ]
+      ],
+      "teammates": [
+        "Excadrill",
+        "Rillaboom",
+        "Mega Salamence",
+        "Farigiraf",
+        "Primarina"
+      ]
+    },
+    "Sylveon": {
+      "types": [
+        "Fairy"
+      ],
+      "base": {
+        "hp": 95,
+        "atk": 65,
+        "def": 65,
+        "spa": 110,
+        "spd": 130,
+        "spe": 60
+      },
+      "abilities": [
+        "Pixilate"
+      ],
+      "roles": [
+        "Spread Attacker",
+        "Bulky Special"
+      ],
+      "usage": {
+        "limitless": 4.5,
+        "s1500": 7.4,
+        "s1630": 5.8,
+        "ingame": 8.9
+      },
+      "delta": 0.3,
+      "defaultSet": {
+        "ability": "Pixilate",
+        "item": "Throat Spray",
+        "nature": "Modest",
+        "sp": {
+          "hp": 28,
+          "atk": 0,
+          "def": 10,
+          "spa": 28,
+          "spd": 0,
+          "spe": 0
+        },
+        "moves": [
+          "Hyper Voice",
+          "Quick Attack",
+          "Yawn",
+          "Protect"
+        ]
+      },
+      "itemOdds": [
+        [
+          "Throat Spray",
+          58
+        ],
+        [
+          "Choice Specs",
+          22
+        ],
+        [
+          "Pixie Plate",
+          12
+        ],
+        [
+          "Leftovers",
+          8
+        ]
+      ],
+      "topMoves": [
+        [
+          "Hyper Voice",
+          99
+        ],
+        [
+          "Protect",
+          78
+        ],
+        [
+          "Quick Attack",
+          62
+        ],
+        [
+          "Yawn",
+          41
+        ],
+        [
+          "Helping Hand",
+          34
+        ],
+        [
+          "Shadow Ball",
+          26
+        ]
+      ],
+      "teammates": [
+        "Whimsicott",
+        "Mega Staraptor",
+        "Rampardos",
+        "Incineroar",
+        "Farigiraf"
+      ]
+    },
+    "Mega Latias": {
+      "types": [
+        "Dragon",
+        "Psychic"
+      ],
+      "base": {
+        "hp": 80,
+        "atk": 100,
+        "def": 120,
+        "spa": 140,
+        "spd": 150,
+        "spe": 110
+      },
+      "abilities": [
+        "Levitate"
+      ],
+      "roles": [
+        "Mega",
+        "Setup",
+        "Bulky Special"
+      ],
+      "isMega": true,
+      "usage": {
+        "limitless": 3.9,
+        "s1500": 5.1,
+        "s1630": 5.8,
+        "ingame": 4.7
+      },
+      "delta": 1.9,
+      "defaultSet": {
+        "ability": "Levitate",
+        "item": "Latiasite",
+        "nature": "Bold",
+        "sp": {
+          "hp": 32,
+          "atk": 0,
+          "def": 18,
+          "spa": 4,
+          "spd": 0,
+          "spe": 12
+        },
+        "moves": [
+          "Stored Power",
+          "Calm Mind",
+          "Recover",
+          "Protect"
+        ]
+      },
+      "itemOdds": [
+        [
+          "Latiasite",
+          100
+        ]
+      ],
+      "topMoves": [
+        [
+          "Calm Mind",
+          88
+        ],
+        [
+          "Recover",
+          86
+        ],
+        [
+          "Stored Power",
+          74
+        ],
+        [
+          "Mist Ball",
+          52
+        ],
+        [
+          "Protect",
+          70
+        ],
+        [
+          "Dragon Pulse",
+          34
+        ]
+      ],
+      "teammates": [
+        "Incineroar",
+        "Rillaboom",
+        "Clefable",
+        "Sneasler",
+        "Grimmsnarl"
+      ]
+    },
+    "Rampardos": {
+      "types": [
+        "Rock"
+      ],
+      "base": {
+        "hp": 97,
+        "atk": 165,
+        "def": 60,
+        "spa": 65,
+        "spd": 50,
+        "spe": 58
+      },
+      "abilities": [
+        "Sheer Force",
+        "Mold Breaker"
+      ],
+      "roles": [
+        "Physical Nuke",
+        "Spread Attacker",
+        "Trick Room Sweeper"
+      ],
+      "usage": {
+        "limitless": 1.8,
+        "s1500": 3.4,
+        "s1630": 2.2,
+        "ingame": 4.5
+      },
+      "delta": 0.4,
+      "defaultSet": {
+        "ability": "Sheer Force",
+        "item": "Life Orb",
+        "nature": "Adamant",
+        "sp": {
+          "hp": 6,
+          "atk": 32,
+          "def": 0,
+          "spa": 0,
+          "spd": 0,
+          "spe": 28
+        },
+        "moves": [
+          "Rock Slide",
+          "Head Smash",
+          "Zen Headbutt",
+          "Protect"
+        ]
+      },
+      "itemOdds": [
+        [
+          "Life Orb",
+          52
+        ],
+        [
+          "Choice Scarf",
+          28
+        ],
+        [
+          "Focus Sash",
+          14
+        ],
+        [
+          "Choice Band",
+          6
+        ]
+      ],
+      "topMoves": [
+        [
+          "Rock Slide",
+          96
+        ],
+        [
+          "Protect",
+          72
+        ],
+        [
+          "Head Smash",
+          64
+        ],
+        [
+          "Hammer Arm",
+          45
+        ],
+        [
+          "Zen Headbutt",
+          38
+        ],
+        [
+          "Crunch",
+          31
+        ]
+      ],
+      "teammates": [
+        "Whimsicott",
+        "Sylveon",
+        "Mega Staraptor",
+        "Farigiraf",
+        "Incineroar"
+      ]
+    },
+    "Dragonite": {
+      "types": [
+        "Dragon",
+        "Flying"
+      ],
+      "base": {
+        "hp": 91,
+        "atk": 134,
+        "def": 95,
+        "spa": 100,
+        "spd": 100,
+        "spe": 80
+      },
+      "abilities": [
+        "Inner Focus",
+        "Multiscale"
+      ],
+      "roles": [
+        "Priority",
+        "Anti-Fake Out",
+        "Physical Sweeper"
+      ],
+      "usage": {
+        "limitless": 8.4,
+        "s1500": 12.6,
+        "s1630": 10.4,
+        "ingame": 13.8
+      },
+      "delta": -0.5,
+      "defaultSet": {
+        "ability": "Inner Focus",
+        "item": "Choice Band",
+        "nature": "Adamant",
+        "sp": {
+          "hp": 14,
+          "atk": 32,
+          "def": 0,
+          "spa": 0,
+          "spd": 0,
+          "spe": 20
+        },
+        "moves": [
+          "Extreme Speed",
+          "Outrage",
+          "Stomping Tantrum",
+          "Low Kick"
+        ]
+      },
+      "itemOdds": [
+        [
+          "Choice Band",
+          46
+        ],
+        [
+          "Loaded Dice",
+          32
+        ],
+        [
+          "Clear Amulet",
+          14
+        ],
+        [
+          "Lum Berry",
+          8
+        ]
+      ],
+      "topMoves": [
+        [
+          "Extreme Speed",
+          92
+        ],
+        [
+          "Scale Shot",
+          48
+        ],
+        [
+          "Protect",
+          46
+        ],
+        [
+          "Stomping Tantrum",
+          58
+        ],
+        [
+          "Low Kick",
+          42
+        ],
+        [
+          "Tailwind",
+          26
+        ]
+      ],
+      "teammates": [
+        "Chien-Pao",
+        "Dondozo",
+        "Gholdengo",
+        "Rillaboom",
+        "Incineroar"
+      ]
+    },
+    "Sinistcha": {
+      "types": [
+        "Grass",
+        "Ghost"
+      ],
+      "base": {
+        "hp": 71,
+        "atk": 60,
+        "def": 106,
+        "spa": 121,
+        "spd": 80,
+        "spe": 70
+      },
+      "abilities": [
+        "Hospitality"
+      ],
+      "roles": [
+        "Redirection",
+        "Trick Room",
+        "Healing Support"
+      ],
+      "usage": {
+        "limitless": 8.9,
+        "s1500": 9.5,
+        "s1630": 10.8,
+        "ingame": 8.7
+      },
+      "delta": -0.7,
+      "defaultSet": {
+        "ability": "Hospitality",
+        "item": "Rocky Helmet",
+        "nature": "Bold",
+        "sp": {
+          "hp": 32,
+          "atk": 0,
+          "def": 24,
+          "spa": 0,
+          "spd": 10,
+          "spe": 0
+        },
+        "moves": [
+          "Matcha Gotcha",
+          "Rage Powder",
+          "Trick Room",
+          "Life Dew"
+        ]
+      },
+      "itemOdds": [
+        [
+          "Rocky Helmet",
+          44
+        ],
+        [
+          "Sitrus Berry",
+          32
+        ],
+        [
+          "Mental Herb",
+          16
+        ],
+        [
+          "Focus Sash",
+          8
+        ]
+      ],
+      "topMoves": [
+        [
+          "Matcha Gotcha",
+          96
+        ],
+        [
+          "Rage Powder",
+          94
+        ],
+        [
+          "Trick Room",
+          86
+        ],
+        [
+          "Life Dew",
+          52
+        ],
+        [
+          "Shadow Ball",
+          38
+        ],
+        [
+          "Strength Sap",
+          24
+        ]
+      ],
+      "teammates": [
+        "Incineroar",
+        "Mega Heatran",
+        "Mega Latias",
+        "Kingambit",
+        "Primarina"
+      ]
+    },
+    "Excadrill": {
+      "types": [
+        "Ground",
+        "Steel"
+      ],
+      "base": {
+        "hp": 110,
+        "atk": 135,
+        "def": 60,
+        "spa": 50,
+        "spd": 65,
+        "spe": 88
+      },
+      "abilities": [
+        "Sand Rush",
+        "Mold Breaker"
+      ],
+      "roles": [
+        "Weather Sweeper",
+        "Spread Attacker"
+      ],
+      "usage": {
+        "limitless": 4.7,
+        "s1500": 6.4,
+        "s1630": 5.6,
+        "ingame": 7.1
+      },
+      "delta": 0.2,
+      "defaultSet": {
+        "ability": "Sand Rush",
+        "item": "Focus Sash",
+        "nature": "Adamant",
+        "sp": {
+          "hp": 2,
+          "atk": 32,
+          "def": 0,
+          "spa": 0,
+          "spd": 0,
+          "spe": 32
+        },
+        "moves": [
+          "High Horsepower",
+          "Iron Head",
+          "Earthquake",
+          "Protect"
+        ]
+      },
+      "itemOdds": [
+        [
+          "Focus Sash",
+          54
+        ],
+        [
+          "Life Orb",
+          28
+        ],
+        [
+          "Clear Amulet",
+          18
+        ]
+      ],
+      "topMoves": [
+        [
+          "Iron Head",
+          96
+        ],
+        [
+          "High Horsepower",
+          91
+        ],
+        [
+          "Protect",
+          88
+        ],
+        [
+          "Earthquake",
+          68
+        ],
+        [
+          "Rock Slide",
+          34
+        ]
+      ],
+      "teammates": [
+        "Mega Tyranitar",
+        "Rillaboom",
+        "Primarina",
+        "Mega Salamence",
+        "Farigiraf"
+      ]
+    },
+    "Venusaur": {
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "base": {
+        "hp": 80,
+        "atk": 82,
+        "def": 83,
+        "spa": 100,
+        "spd": 100,
+        "spe": 80
+      },
+      "abilities": [
+        "Chlorophyll"
+      ],
+      "roles": [
+        "Weather Sweeper",
+        "Sleep Disruption"
+      ],
+      "usage": {
+        "limitless": 2.6,
+        "s1500": 4.8,
+        "s1630": 3.5,
+        "ingame": 5.9
+      },
+      "delta": 0.1,
+      "defaultSet": {
+        "ability": "Chlorophyll",
+        "item": "Focus Sash",
+        "nature": "Modest",
+        "sp": {
+          "hp": 2,
+          "atk": 0,
+          "def": 0,
+          "spa": 32,
+          "spd": 0,
+          "spe": 32
+        },
+        "moves": [
+          "Sludge Bomb",
+          "Leaf Storm",
+          "Sleep Powder",
+          "Protect"
+        ]
+      },
+      "itemOdds": [
+        [
+          "Focus Sash",
+          62
+        ],
+        [
+          "Life Orb",
+          26
+        ],
+        [
+          "Wide Lens",
+          12
+        ]
+      ],
+      "topMoves": [
+        [
+          "Sludge Bomb",
+          95
+        ],
+        [
+          "Sleep Powder",
+          92
+        ],
+        [
+          "Protect",
+          89
+        ],
+        [
+          "Leaf Storm",
+          68
+        ],
+        [
+          "Earth Power",
+          44
+        ],
+        [
+          "Weather Ball",
+          38
+        ]
+      ],
+      "teammates": [
+        "Mega Charizard Y",
+        "Whimsicott",
+        "Garchomp",
+        "Incineroar",
+        "Farigiraf"
+      ]
+    },
+    "Basculegion": {
+      "types": [
+        "Water",
+        "Ghost"
+      ],
+      "base": {
+        "hp": 120,
+        "atk": 112,
+        "def": 65,
+        "spa": 80,
+        "spd": 75,
+        "spe": 78
+      },
+      "abilities": [
+        "Swift Swim",
+        "Adaptability"
+      ],
+      "roles": [
+        "Weather Sweeper",
+        "Priority"
+      ],
+      "usage": {
+        "limitless": 6.0,
+        "s1500": 8.9,
+        "s1630": 7.4,
+        "ingame": 9.2
+      },
+      "delta": -1.4,
+      "defaultSet": {
+        "ability": "Swift Swim",
+        "item": "Choice Band",
+        "nature": "Adamant",
+        "sp": {
+          "hp": 2,
+          "atk": 32,
+          "def": 0,
+          "spa": 0,
+          "spd": 0,
+          "spe": 32
+        },
+        "moves": [
+          "Wave Crash",
+          "Last Respects",
+          "Aqua Jet",
+          "Flip Turn"
+        ]
+      },
+      "itemOdds": [
+        [
+          "Choice Band",
+          48
+        ],
+        [
+          "Choice Scarf",
+          26
+        ],
+        [
+          "Life Orb",
+          18
+        ],
+        [
+          "Focus Sash",
+          8
+        ]
+      ],
+      "topMoves": [
+        [
+          "Wave Crash",
+          96
+        ],
+        [
+          "Last Respects",
+          94
+        ],
+        [
+          "Aqua Jet",
+          88
+        ],
+        [
+          "Flip Turn",
+          54
+        ],
+        [
+          "Protect",
+          36
+        ]
+      ],
+      "teammates": [
+        "Pelipper",
+        "Archaludon",
+        "Rillaboom",
+        "Sneasler",
+        "Mega Metagross"
+      ]
+    },
+    "Mega Metagross": {
+      "types": [
+        "Steel",
+        "Psychic"
+      ],
+      "base": {
+        "hp": 80,
+        "atk": 145,
+        "def": 150,
+        "spa": 105,
+        "spd": 110,
+        "spe": 110
+      },
+      "abilities": [
+        "Tough Claws"
+      ],
+      "roles": [
+        "Mega",
+        "Physical Sweeper",
+        "Priority"
+      ],
+      "isMega": true,
+      "usage": {
+        "limitless": 2.2,
+        "s1500": 5.4,
+        "s1630": 3.9,
+        "ingame": 6.1
+      },
+      "delta": -0.3,
+      "defaultSet": {
+        "ability": "Tough Claws",
+        "item": "Metagrossite",
+        "nature": "Jolly",
+        "sp": {
+          "hp": 10,
+          "atk": 24,
+          "def": 0,
+          "spa": 0,
+          "spd": 0,
+          "spe": 32
+        },
+        "moves": [
+          "Heavy Slam",
+          "Psychic Fangs",
+          "Bullet Punch",
+          "Protect"
+        ]
+      },
+      "itemOdds": [
+        [
+          "Metagrossite",
+          100
+        ]
+      ],
+      "topMoves": [
+        [
+          "Protect",
+          94
+        ],
+        [
+          "Heavy Slam",
+          84
+        ],
+        [
+          "Psychic Fangs",
+          82
+        ],
+        [
+          "Bullet Punch",
+          68
+        ],
+        [
+          "Stomping Tantrum",
+          54
+        ],
+        [
+          "Ice Punch",
+          32
+        ]
+      ],
+      "teammates": [
+        "Pelipper",
+        "Rillaboom",
+        "Incineroar",
+        "Whimsicott",
+        "Primarina"
+      ]
+    },
+    "Annihilape": {
+      "types": [
+        "Fighting",
+        "Ghost"
+      ],
+      "base": {
+        "hp": 110,
+        "atk": 115,
+        "def": 80,
+        "spa": 50,
+        "spd": 90,
+        "spe": 90
+      },
+      "abilities": [
+        "Defiant"
+      ],
+      "roles": [
+        "Setup",
+        "Intimidate Punish",
+        "Bulky Physical"
+      ],
+      "usage": {
+        "limitless": 2.4,
+        "s1500": 6.1,
+        "s1630": 4.2,
+        "ingame": 6.8
+      },
+      "delta": 0.2,
+      "defaultSet": {
+        "ability": "Defiant",
+        "item": "Leftovers",
+        "nature": "Careful",
+        "sp": {
+          "hp": 32,
+          "atk": 4,
+          "def": 10,
+          "spa": 0,
+          "spd": 16,
+          "spe": 4
+        },
+        "moves": [
+          "Rage Fist",
+          "Drain Punch",
+          "Bulk Up",
+          "Protect"
+        ]
+      },
+      "itemOdds": [
+        [
+          "Leftovers",
+          54
+        ],
+        [
+          "Choice Scarf",
+          26
+        ],
+        [
+          "Sitrus Berry",
+          12
+        ],
+        [
+          "Safety Goggles",
+          8
+        ]
+      ],
+      "topMoves": [
+        [
+          "Rage Fist",
+          98
+        ],
+        [
+          "Drain Punch",
+          76
+        ],
+        [
+          "Protect",
+          72
+        ],
+        [
+          "Bulk Up",
+          68
+        ],
+        [
+          "Final Gambit",
+          28
+        ]
+      ],
+      "teammates": [
+        "Maushold",
+        "Whimsicott",
+        "Incineroar",
+        "Rillaboom",
+        "Grimmsnarl"
+      ]
+    },
+    "Maushold": {
+      "types": [
+        "Normal"
+      ],
+      "base": {
+        "hp": 74,
+        "atk": 75,
+        "def": 70,
+        "spa": 65,
+        "spd": 75,
+        "spe": 111
+      },
+      "abilities": [
+        "Friend Guard"
+      ],
+      "roles": [
+        "Redirection",
+        "Friend Guard",
+        "Support"
+      ],
+      "usage": {
+        "limitless": 2.1,
+        "s1500": 5.2,
+        "s1630": 3.8,
+        "ingame": 5.5
+      },
+      "delta": 0.0,
+      "defaultSet": {
+        "ability": "Friend Guard",
+        "item": "Focus Sash",
+        "nature": "Jolly",
+        "sp": {
+          "hp": 32,
+          "atk": 0,
+          "def": 2,
+          "spa": 0,
+          "spd": 0,
+          "spe": 32
+        },
+        "moves": [
+          "Follow Me",
+          "Beat Up",
+          "Super Fang",
+          "Protect"
+        ]
+      },
+      "itemOdds": [
+        [
+          "Focus Sash",
+          52
+        ],
+        [
+          "Safety Goggles",
+          30
+        ],
+        [
+          "Wide Lens",
+          18
+        ]
+      ],
+      "topMoves": [
+        [
+          "Follow Me",
+          97
+        ],
+        [
+          "Protect",
+          90
+        ],
+        [
+          "Super Fang",
+          72
+        ],
+        [
+          "Beat Up",
+          54
+        ],
+        [
+          "Taunt",
+          36
+        ],
+        [
+          "Helping Hand",
+          28
+        ]
+      ],
+      "teammates": [
+        "Annihilape",
+        "Archaludon",
+        "Gholdengo",
+        "Mega Latias",
+        "Mega Salamence"
+      ]
+    },
+    "Grimmsnarl": {
+      "types": [
+        "Dark",
+        "Fairy"
+      ],
+      "base": {
+        "hp": 95,
+        "atk": 120,
+        "def": 65,
+        "spa": 95,
+        "spd": 75,
+        "spe": 60
+      },
+      "abilities": [
+        "Prankster"
+      ],
+      "roles": [
+        "Screens",
+        "Disruption",
+        "Support"
+      ],
+      "usage": {
+        "limitless": 4.2,
+        "s1500": 7.1,
+        "s1630": 5.4,
+        "ingame": 8.0
+      },
+      "delta": -0.5,
+      "defaultSet": {
+        "ability": "Prankster",
+        "item": "Light Clay",
+        "nature": "Careful",
+        "sp": {
+          "hp": 32,
+          "atk": 0,
+          "def": 18,
+          "spa": 0,
+          "spd": 16,
+          "spe": 0
+        },
+        "moves": [
+          "Reflect",
+          "Light Screen",
+          "Spirit Break",
+          "Thunder Wave"
+        ]
+      },
+      "itemOdds": [
+        [
+          "Light Clay",
+          84
+        ],
+        [
+          "Covert Cloak",
+          10
+        ],
+        [
+          "Sitrus Berry",
+          6
+        ]
+      ],
+      "topMoves": [
+        [
+          "Reflect",
+          96
+        ],
+        [
+          "Light Screen",
+          96
+        ],
+        [
+          "Spirit Break",
+          92
+        ],
+        [
+          "Thunder Wave",
+          54
+        ],
+        [
+          "Parting Shot",
+          42
+        ],
+        [
+          "Fake Out",
+          16
+        ]
+      ],
+      "teammates": [
+        "Mega Latias",
+        "Annihilape",
+        "Gholdengo",
+        "Mega Heatran",
+        "Primarina"
+      ]
+    },
+    "Mega Tatsugiri": {
+      "types": [
+        "Dragon",
+        "Water"
+      ],
+      "base": {
+        "hp": 68,
+        "atk": 65,
+        "def": 90,
+        "spa": 160,
+        "spd": 125,
+        "spe": 92
+      },
+      "abilities": [
+        "Special Order"
+      ],
+      "roles": [
+        "Mega",
+        "Special Nuke",
+        "Spread Attacker"
+      ],
+      "isMega": true,
+      "usage": {
+        "limitless": 4.1,
+        "s1500": 6.2,
+        "s1630": 5.4,
+        "ingame": 7.1
+      },
+      "delta": 4.1,
+      "defaultSet": {
+        "ability": "Special Order",
+        "item": "Tatsugirite",
+        "nature": "Timid",
+        "sp": {
+          "hp": 2,
+          "atk": 0,
+          "def": 0,
+          "spa": 32,
+          "spd": 0,
+          "spe": 32
+        },
+        "moves": [
+          "Draco Meteor",
+          "Muddy Water",
+          "Icy Wind",
+          "Protect"
+        ]
+      },
+      "itemOdds": [
+        [
+          "Tatsugirite",
+          100
+        ]
+      ],
+      "topMoves": [
+        [
+          "Draco Meteor",
+          96
+        ],
+        [
+          "Muddy Water",
+          93
+        ],
+        [
+          "Protect",
+          90
+        ],
+        [
+          "Icy Wind",
+          72
+        ],
+        [
+          "Helping Hand",
+          28
+        ]
+      ],
+      "teammates": [
+        "Dondozo",
+        "Rillaboom",
+        "Incineroar",
+        "Gholdengo",
+        "Whimsicott"
+      ]
+    }
+  },
+  "popularTeams": [
+    {
+      "id": "limitless-heatran-grassy",
+      "name": "Grassy Core + Mega Heatran Balance",
+      "archetype": "Balance / Grassy Terrain",
+      "bracket": "Limitless Top Cut (Reg M-D)",
+      "placement": "1st Place \u2014 Reg M-D Weekly (68p)",
+      "date": "2026-12-09",
+      "notes": "Dominant Reg M-D structure. Rillaboom enables Grassy Seed Sneasler while mitigating Earthquake damage into Mega Heatran.",
+      "mons": [
+        "Rillaboom",
+        "Sneasler",
+        "Mega Heatran",
+        "Primarina",
+        "Incineroar",
+        "Farigiraf"
+      ]
+    },
+    {
+      "id": "limitless-froslass-ho",
+      "name": "Mega Froslass Snow Offense",
+      "archetype": "Fast Snow / Hyper Offense",
+      "bracket": "Showdown 1630+ Ladder",
+      "placement": "Top 4 \u2014 Reg M-D $20+ Shiny (62p)",
+      "date": "2026-12-05",
+      "notes": "Snow Warning 100% Blizzard pressure paired with Kingambit and Garchomp to punish Steel- and Fire-type switch-ins.",
+      "mons": [
+        "Mega Froslass",
+        "Rillaboom",
+        "Incineroar",
+        "Kingambit",
+        "Garchomp",
+        "Primarina"
+      ]
+    },
+    {
+      "id": "limitless-zardy-sun",
+      "name": "Drought Mega Charizard Y Sun",
+      "archetype": "Sun / Tailwind Offense",
+      "bracket": "In-Game Ultra\u2013Master Ball",
+      "placement": "Top 8 \u2014 Champions Reg M-D Open",
+      "date": "2026-12-04",
+      "notes": "Whimsicott Tailwind + Drought Heat Wave nukes unprepared leads. Chlorophyll Venusaur threatens fast Sleep Powder.",
+      "mons": [
+        "Mega Charizard Y",
+        "Venusaur",
+        "Whimsicott",
+        "Garchomp",
+        "Farigiraf",
+        "Incineroar"
+      ]
+    },
+    {
+      "id": "limitless-rain-arch",
+      "name": "Drizzle Archaludon + Basculegion Rain",
+      "archetype": "Rain / Speed Control",
+      "bracket": "Showdown 1500\u20131600 ELO",
+      "placement": "Top 8 \u2014 Reg M-D Weekly",
+      "date": "2026-12-06",
+      "notes": "Classic Rain mode with Electro Shot Archaludon and Swift Swim Basculegion; Mega Metagross cleans up opposing Grassy cores.",
+      "mons": [
+        "Pelipper",
+        "Archaludon",
+        "Basculegion",
+        "Rillaboom",
+        "Sneasler",
+        "Mega Metagross"
+      ]
+    },
+    {
+      "id": "limitless-dozo-tatsu",
+      "name": "Dondozo Commander + Mega Gengar Trap",
+      "archetype": "Commander / Endgame Trap",
+      "bracket": "Showdown 1630+ Ladder",
+      "placement": "Top 4 \u2014 Reg M-D Dec Cup",
+      "date": "2026-12-04",
+      "notes": "Dual win condition: overwhelm with +2 Dondozo or clean up late game with Shadow Tag Mega Gengar + Dragonite.",
+      "mons": [
+        "Dondozo",
+        "Tatsugiri",
+        "Mega Gengar",
+        "Dragonite",
+        "Gholdengo",
+        "Rillaboom"
+      ]
+    },
+    {
+      "id": "limitless-mence-goodstuffs",
+      "name": "Mega Salamence + Gholdengo Tailwind",
+      "archetype": "Tailwind / Spread Offense",
+      "bracket": "Showdown 1500\u20131600 ELO",
+      "placement": "Top 16 \u2014 Reg M-D Circuit",
+      "date": "2026-12-07",
+      "notes": "Aerilate Hyper Voice + Make It Rain spread core backed by Defiant Kingambit to deter opposing Intimidate cycles.",
+      "mons": [
+        "Mega Salamence",
+        "Gholdengo",
+        "Whimsicott",
+        "Incineroar",
+        "Kingambit",
+        "Primarina"
+      ]
+    },
+    {
+      "id": "limitless-floette-chomp",
+      "name": "Mega Floette + Garchomp Bulky Offense",
+      "archetype": "Bulky Offense",
+      "bracket": "Limitless Top Cut (Reg M-D)",
+      "placement": "2nd Place \u2014 Reg M-D Weekly",
+      "date": "2026-12-08",
+      "notes": "Flower Veil Mega Floette protects Rillaboom from Intimidate/status while launching massive Fairy STAB.",
+      "mons": [
+        "Mega Floette",
+        "Rillaboom",
+        "Incineroar",
+        "Garchomp",
+        "Kingambit",
+        "Sinistcha"
+      ]
+    },
+    {
+      "id": "limitless-sand-ttar",
+      "name": "Mega Tyranitar Sand + Screens Latias Pivot",
+      "archetype": "Sand / Weather Control",
+      "bracket": "In-Game Ultra\u2013Master Ball",
+      "placement": "Master Ball Top 500",
+      "date": "2026-12-09",
+      "notes": "Sand Stream disrupts Sun/Snow/Rain leads while Sand Rush Excadrill outspeeds nearly the entire unboosted format.",
+      "mons": [
+        "Mega Tyranitar",
+        "Excadrill",
+        "Rillaboom",
+        "Primarina",
+        "Farigiraf",
+        "Incineroar"
+      ]
+    }
+  ]
+}
